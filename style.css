@@ -1,0 +1,248 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #0d1a2e;
+    color: #ffffff;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: #ffffff;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    padding: 20px 50px;
+    display: flex;
+    justify-content: center;
+}
+
+nav {
+    width: 100%;
+    max-width: 1200px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+
+}
+
+nav ul {
+    display: flex;
+    gap: 40px;
+}
+
+.contact-us {
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+main {
+    width: 1180px; 
+    margin: 0 auto;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.hero {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    max-width: 1200px;
+}
+
+.hero-content {
+    max-width: 500px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero-content .highlight {
+    color: #007bff;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.hero-buttons .btn-primary {
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-right: 20px;
+}
+
+.hero-buttons .btn-secondary {
+    background-color: transparent;
+    color: #ffffff;
+    border: 1px solid #ffffff;
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.hero-image img {
+    max-width: 680px;
+}
+
+.why-blockchain {
+    text-align: center;
+    padding: 50px;
+    max-width: 1200px;
+}
+
+.why-blockchain h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.features {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.feature {
+    background-color: #1a2c47;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 250px;
+}
+
+.feature img {
+    margin-bottom: 20px;
+    padding: 3px;
+    background-color: #10223c;   
+    border-radius: 5px;
+}
+
+.feature h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.why-matters {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px;
+    max-width: 1200px;
+}
+
+.matters-content {
+    max-width: 500px;
+}
+
+.matters-content h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.matters-content p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.matters-content .btn-primary {
+    background-color: #007bff;
+    color: #ffffff;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.pricing {
+    text-align: center;
+    padding: 50px;
+    max-width: 1200px;
+}
+
+.pricing h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.plans {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 50px;
+}
+
+.plan {
+    background-color: #1a2c47;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 300px;
+    text-align: left;
+    position: relative;
+}
+
+.plan.popular {
+    border: 2px solid #007bff;
+}
+
+.most-popular {
+    background-color: #007bff;
+    color: #ffffff;
+    padding: 5px 10px;
+    border-radius: 5px;
+    position: absolute;
+    top: -15px;
+    right: 20px;
+}
+
+.plan h4 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+.price {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.price span {
+    font-size: 18px;
+    font-weight: normal;
+}
+
+.plan ul {
+    margin-top: 20px;
+}
+
+.plan ul li {
+    margin-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 50px;
+}
